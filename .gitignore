@@ -1,0 +1,16 @@
+# Ephemeral mid-task agent handoffs
+HANDOFF.md
+
+# Local secrets & private scratch space
+.env
+.env.*
+.local/
+
+# Heavy binary media/archives (lightweight images & HTML stay tracked)
+*.mp4
+*.mov
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
